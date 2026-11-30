@@ -26,7 +26,7 @@ const abdurRahman = {
     backend:  ["PHP", "Laravel", "MySQL", "Redis", "WebSockets"],
     frontend: ["Vue 3", "Pinia", "Vuetify", "Tailwind CSS"],
     ml:       ["Python", "PyTorch", "Hugging Face", "scikit-learn", "BiomedCLIP"],
-    llm:      ["OpenRouter", "Gemini", "GPT-4o", "structured outputs", "grounding guards"],
+    llm:      ["OpenRouter", "Gemini", "Claude", "GPT", "structured outputs", "model benchmarking", "grounding guards"],
     agentic:  ["Claude Code", "Codex", "Copilot custom agents"],
   },
 };
@@ -46,7 +46,8 @@ const abdurRahman = {
 [2024-12 → NOW] Software Engineer @ Shabuj Global Education
                 ├── Channel Partner Panel (app.shabujglobal.com): 44,600+ leads · 5,180+ applications · 867+ staff users
                 ├── 820+ commits, 91 PRs — 2nd-largest contributor
-                ├── LLM document classification: multi-model fallback (Gemini → GPT-4o → GPT-4o-mini), confidence-gated escalation
+                ├── LLM document classification: cross-vendor chain (Gemini 3.5 Flash-Lite → Claude Haiku 5.5 → GPT-5.4-mini),
+                │   Sonnet escalation; benchmarked 8 models: 2–4× cheaper, image latency 6.6 s → 2.4 s
                 ├── AI counsellor chat: grounded FAQ answers with hallucination guards, cost caps, SLA routing
                 ├── Security audit (XSS, IDOR, SSRF, auth hardening) + query-count performance work
                 └── Advex Direct (app.advexdirect.com): agency ↔ 142 UK universities portal
