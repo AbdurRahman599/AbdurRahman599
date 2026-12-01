@@ -11,6 +11,7 @@
   <a href="mailto:abdurrahman.cse.iiuc@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/abdur-rahman9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://orcid.org/0009-0005-5495-5405"><img src="https://img.shields.io/badge/ORCID-0009--0005--5495--5405-A6CE39?style=flat-square&logo=orcid&logoColor=white" /></a>
+  <a href="https://scholar.google.com/citations?user=syFvau0AAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" /></a>
   <a href="https://abdurrahman599.github.io"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=githubpages&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Chattogram,_Bangladesh-2ea44f?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
