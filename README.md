@@ -21,8 +21,8 @@
 ```typescript
 const abdurRahman = {
   role:      "Software Engineer @ Shabuj Global Education (London, UK · hybrid)",
-  builds:    ["Production CRM used by 867+ staff", "LLM document + chat pipelines", "Security & performance hardening"],
-  research:  ["Risk-controlled deferral for chest X-ray AI", "Conformal prediction", "Explainable AI"],
+  builds:    ["Production CRM: 17 branches, 44,600+ leads", "LLM document + chat pipelines", "Security & performance hardening"],
+  research:  ["Risk-controlled referral for chest X-ray AI", "Conformal prediction", "Explainable AI"],
   stack: {
     backend:  ["PHP", "Laravel", "MySQL", "Redis", "WebSockets"],
     frontend: ["Vue 3", "Pinia", "Vuetify", "Tailwind CSS"],
@@ -37,7 +37,7 @@ const abdurRahman = {
 
 | | Paper | Venue | Status |
 |---|---|---|---|
-| **J1** | *Referral workload at specified missed-finding risk for chest radiograph AI across datasets* — sole author · [code](https://github.com/AbdurRahman599/adaptive-risk-gate) | Journal of Medical Imaging (SPIE) | Submitted 2026 |
+| **J1** | *Referral rates of chest radiograph AI at prespecified risk targets for missed critical findings* — sole author · [code](https://github.com/AbdurRahman599/adaptive-risk-gate) | European Journal of Radiology (Elsevier) | Submitted Dec 2026 |
 | **J2** | *RAVE: Risk Aware View Evaluation Framework for Chest Radiograph* — first author, with M. N. Mowla | Academic Radiology (Elsevier) | Submitted 2026 |
 | **C1** | *A Semi-supervised Ensemble Approach for Explainable AI-Driven Detection of Stress in Social Media Textual Data* — first author, with M. J. A. Patwary | Springer LNNS vol. 1798 (BIM 2025) | [Published](https://doi.org/10.1007/978-3-032-15346-3_14) |
 
@@ -45,7 +45,7 @@ const abdurRahman = {
 
 ```log
 [2024-12 → NOW] Software Engineer @ Shabuj Global Education
-                ├── Channel Partner Panel (app.shabujglobal.com): 44,600+ leads · 5,180+ applications · 867+ staff users
+                ├── Channel Partner Panel (app.shabujglobal.com): 17 branches · 44,600+ leads · 5,200+ applications · 3,900+ students
                 ├── 820+ commits, 91 PRs — 2nd-largest contributor
                 ├── LLM document classification: cross-vendor chain (Gemini 3.5 Flash-Lite → Claude Haiku 5.5 → GPT-5.4-mini),
                 │   Sonnet escalation; benchmarked 8 models: 2–4× cheaper, image latency 6.6 s → 2.4 s
@@ -63,12 +63,12 @@ const abdurRahman = {
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/AbdurRahman599/adaptive-risk-gate">🩻 adaptive-risk-gate</a></h4>
-      <p>Risk-controlled referral for chest X-ray AI across MIMIC-CXR, NIH ChestX-ray14 and CheXpert Plus. Certified missed-finding risk targets met in 72/72 settings; 29.9% referral vs 54–60% for conformal and learning-to-defer baselines.</p>
+      <p>Preregistered study of how many chest radiographs an AI must refer to keep missed critical findings below 8%, 5% and 4% targets (Learn-then-Test). Realized risk 7.21% / 4.24% / 3.35% on a sealed 7,971-patient cohort; 13.5 fewer referrals per 1,000 than abnormality triage at 8%. Submitted to EJR.</p>
       <p><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://app.shabujglobal.com">🏢 Channel Partner Panel</a> <sub>(private, production)</sub></h4>
-      <p>Student-recruitment CRM for 17 branches. Laravel 11 + Vue 3 SPA, ~450 REST endpoints, Reverb WebSockets, Redis queues, Expo push, Gmail API, LLM document automation.</p>
+      <p>Student-recruitment CRM for 17 branches (44,600+ leads, 5,200+ applications). Laravel 11 + Vue 3 SPA, ~450 REST endpoints, Reverb WebSockets, Redis queues, Expo push, Gmail API, LLM document automation.</p>
       <p><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /></p>
     </td>
   </tr>
